@@ -1,0 +1,13 @@
+services:
+  simba:
+    build: .
+    container_name: simba-inventaris
+    ports:
+      - "5000:5000"
+    environment:
+      DATABASE_PATH: /app/data/simba.db
+    volumes:
+      - data_simba:/app/data
+    restart: unless-stopped
+volumes:
+  data_simba:
