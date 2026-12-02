@@ -5,9 +5,9 @@ Aplikasi inventaris berbahasa Indonesia untuk mengelola data barang, memantau st
 ## Identitas
 - Nama: Berliana Qusnul Martines
 - NIM: 2371020062
-- Kelas: [Isi kelas]
-- Repository GitHub: [Isi tautan]
-- Video Google Drive: [Isi tautan]
+- Kelas: 7D
+- Repository GitHub: https://github.com/trrunncate/SIMBA-Inventaris
+- Video Google Drive: (https://drive.google.com/drive/folders/1xsHbFkTlJdVBi5Iz5e6KQjkaXx33rVHj?usp=sharing)
 
 ## Fitur
 Dashboard, CRUD barang, pencarian, kategori/lokasi/kondisi, stok minimum, transaksi masuk-keluar, riwayat transaksi, dan penyimpanan SQLite.
@@ -89,10 +89,3 @@ Akses http://localhost:5000. Database disimpan pada volume agar persisten.
 7. `build: menambahkan Docker dan Compose`
 8. `docs: melengkapi README`
 
-Jangan membuat satu commit untuk seluruh proyek. Lakukan commit sesuai tahapan perubahan nyata.
-
-## Rangka video 10–15 menit
-1 menit pembukaan dan identitas; 4–5 menit struktur kode, fundamental, list/dictionary, encapsulation/inheritance, GitHub; 3–4 menit request-response JSON dan demo error 400/404/409; 3–4 menit Dockerfile, docker build, docker run, dan demonstrasi aplikasi.
-
-## Batasan
-Versi tugas skala mikro ini belum memiliki login/otorisasi pengguna, ekspor laporan, dan unggah foto barang.
