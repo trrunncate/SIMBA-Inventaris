@@ -80,12 +80,11 @@ docker compose up --build
 Akses http://localhost:5000. Database disimpan pada volume agar persisten.
 
 ## Rencana commit bertahap
-1. `chore: membuat struktur awal proyek SIMBA`
-2. `feat: membuat database dan model barang`
-3. `feat: menambahkan repository inventaris`
-4. `feat: membuat REST API dan validasi`
-5. `feat: membuat antarmuka web SIMBA`
-6. `test: menambahkan pengujian API`
-7. `build: menambahkan Docker dan Compose`
-8. `docs: melengkapi README`
+1. Pembuatan struktur awal proyek SIMBA.
+2. Pembuatan database dan model barang.
+3. Penambahan fitur pengelolaan data inventaris.
+4. Pengembangan REST API dan validasi data.
+5. Pembuatan antarmuka website SIMBA.
+6. Penambahan pengujian API inventaris.
+7. Integrasi Docker dan dokumentasi proyek.
 
